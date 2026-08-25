@@ -1,0 +1,136 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.profile {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #2563eb;
+    padding: 5px;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-size: 36px;
+    color: #1e3a8a;
+}
+
+h3 {
+    margin-top: 5px;
+    color: #2563eb;
+    font-size: 21px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #555;
+}
+
+h2 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #1e3a8a;
+    font-size: 26px;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background: #dbe4f0;
+    margin: 35px 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+li {
+    background: #eff6ff;
+    color: #1e40af;
+    margin: 10px 0;
+    padding: 13px;
+    border-radius: 10px;
+    font-size: 16px;
+    border-left: 5px solid #2563eb;
+    transition: 0.3s;
+}
+
+li:hover {
+    background: #dbeafe;
+    transform: translateX(5px);
+}
+
+a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 13px 25px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #1e3a8a;
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 85%;
+        padding: 25px;
+        margin: 20px auto;
+    }
+
+    .profile {
+        width: 130px;
+        height: 130px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    li {
+        font-size: 14px;
+    }
+}
